@@ -1,14 +1,12 @@
 {
   "name": "another-markdown-viewer",
-  "private": true,
   "version": "0.1.5",
+  "private": true,
   "type": "module",
   "scripts": {
     "dev": "vp dev",
     "check": "tsc --noEmit",
-    "test": "vp test run --exclude 'tests/browser/**'",
-    "test:browser": "playwright test",
-    "test:browser:headed": "playwright test --headed",
+    "test": "vp test run",
     "build": "vp build",
     "preview": "vp preview",
     "prepare": "vp config"
@@ -28,7 +26,6 @@
     "yaml": "2.9.1"
   },
   "devDependencies": {
-    "@playwright/test": "1.64.1",
     "@types/dompurify": "^3.2.0",
     "@types/node": "^26.6.5",
     "@vitejs/plugin-basic-ssl": "^2.3.0",

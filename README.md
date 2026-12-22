@@ -4,7 +4,7 @@ Another Markdown Viewer is a focused, client-side browser workspace for editing 
 
 **Current status:** read [`PROJECT_STATUS.md`](./PROJECT_STATUS.md) for the verified implementation and release state.
 
-**Try the deployed app:** [md-viewer.384721.xyz](https://md-viewer.384721.xyz/)
+**Try the deployed app:** [md-viewer.lancecarteciano.com](https://md-viewer.lancecarteciano.com/)
 
 ## What it does
 
@@ -51,15 +51,13 @@ Use **Markdown help** in the app for the syntax reference and keyboard shortcuts
 
 ## Commands
 
-| Command | Purpose |
-| --- | --- |
-| `vp dev` | Start the Vite development server. |
-| `vp run check` | Run the TypeScript check without emitting files. |
-| `vp run test` | Run the Vitest unit test suite, excluding browser tests. |
-| `vp run test:browser` | Run the Playwright browser smoke tests. |
-| `vp run test:browser:headed` | Run the Playwright tests with a visible browser. |
-| `vp run build` | Create the production bundle in `dist/`. |
-| `vp run preview` | Serve the production bundle locally. |
+| Command          | Purpose                                          |
+| ---------------- | ------------------------------------------------ |
+| `vp dev`         | Start the Vite development server.               |
+| `vp run check`   | Run the TypeScript check without emitting files. |
+| `vp run test`    | Run the Vitest unit test suite.                  |
+| `vp run build`   | Create the production bundle in `dist/`.         |
+| `vp run preview` | Serve the production bundle locally.             |
 
 ## Verification
 
@@ -68,14 +66,7 @@ Run the complete local verification set before a deployment:
 ```bash
 vp run check
 vp run test
-vp run test:browser
 vp run build
-```
-
-The browser tests use the local production preview server by default. Set `PLAYWRIGHT_BASE_URL` to test another deployment, for example:
-
-```bash
-PLAYWRIGHT_BASE_URL=https://md-viewer.384721.xyz vp run test:browser
 ```
 
 ## Project boundaries

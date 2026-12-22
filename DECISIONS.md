@@ -106,6 +106,14 @@ This file records the accepted product contract. Implementation must follow it.
 - Use `browser-fs-access`.
 - Keep the application client-side. Do not require a backend runtime in v1.
 
+## Search and sharing
+
+- Use `https://md-viewer.lancecarteciano.com/` as the only canonical URL.
+- Keep search and social metadata static in `index.html`.
+- Keep `pages.dev` hosts out of search results.
+- Return status 404 for unknown paths.
+- Do not add marketing content to the editor for search purposes.
+
 ## Acceptance and ownership
 
 - Acceptance is production-ready through the first six phases: document/recovery, source editing, rendered preview, GFM rendering/sanitization, file handling/PDF export, and responsive behavior.
@@ -180,7 +188,7 @@ This file records the accepted product contract. Implementation must follow it.
 - Use Vite+ (`vp`) for package management and project scripts.
 - Use kebab-case filenames, PascalCase types and components, camelCase functions and variables, and UPPER_SNAKE_CASE only for true constants.
 - Keep the initial repository structure small: root project documents, `public/`, `src/`, and `tests/`.
-- Use Vitest for focused unit tests and Playwright for browser smoke tests.
+- Use Vitest for focused unit tests.
 - Keep scripts minimal: `vp dev`, `vp run check`, `vp run test`, `vp run build`, and `vp run preview`.
 - Use `AGENTS.md` as task router, `DECISIONS.md` as product contract, `DESIGN.md` as design identity, and `README.md` as setup and command guide.
 - Use the Google `DESIGN.md` shape: YAML front matter for tokens and Markdown sections for rationale and rules.

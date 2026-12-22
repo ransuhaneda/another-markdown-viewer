@@ -6,7 +6,7 @@ This roadmap breaks the product contract into focused phases. Each phase should 
 
 - **Phase 0 — Project foundation:** complete in the current repository.
 - **Phases 1–8 — Product implementation:** implemented in the current source tree, with unit coverage present for the main phase areas.
-- **Phase 9 — Release verification:** open. TypeScript, unit tests, and build pass. The browser suite requires a confirmed Markdown Viewer preview target before its failures can be classified.
+- **Phase 9 — Release verification:** open. TypeScript, unit tests, and build pass. Product-owner browser review remains open for accessibility, performance, responsive behavior, recovery, unsafe content handling, file operations, and print output.
 
 These markers describe repository evidence, not a substitute for the browser and product-owner checks listed below.
 
@@ -309,4 +309,4 @@ vp dev
 
 ## Current starting point
 
-The project is past the foundation and implementation phases. Start remaining work at Phase 9: confirm the browser test target, rerun the browser suite, investigate any genuine product failures, and record the result in `PROJECT_STATUS.md`. Do not restart earlier phases unless new evidence shows that an accepted contract is missing.
+The project is past the foundation and implementation phases. Start remaining work at Phase 9: complete the product-owner browser review and record the result in `PROJECT_STATUS.md`. Do not restart earlier phases unless new evidence shows that an accepted contract is missing.

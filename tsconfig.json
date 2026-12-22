@@ -16,6 +16,5 @@
     "isolatedModules": true,
     "lib": ["ES2022", "DOM", "DOM.Iterable"]
   },
-  "include": ["src", "tests", "vite.config.ts"],
-  "exclude": ["tests/browser"]
+  "include": ["src", "tests", "vite.config.ts"]
 }
